@@ -1,7 +1,8 @@
 ultralytics
-opencv-python
+opencv-python-headless==4.10.0.84
 streamlit
-numpy
+numpy<2
+pandas
 Pillow
 pyyaml
 lxml
